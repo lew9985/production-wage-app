@@ -1,0 +1,24 @@
+{
+  "name": "production-wage-app",
+  "version": "1.0.0",
+  "description": "生产统计 + 工资计算 APP",
+  "main": "main.js",
+  "scripts": {
+    "dev:app": "uni -p app",
+    "dev:h5": "uni",
+    "build:app": "uni build -p app",
+    "build:h5": "uni build"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "pinia": "^2.1.7",
+    "@dcloudio/uni-app": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5000720260416001"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.8",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5000720260416001",
+    "typescript": "^5.4.5",
+    "vite": "5.2.8"
+  }
+}

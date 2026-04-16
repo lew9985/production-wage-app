@@ -1,0 +1,50 @@
+/* 全局样式变量 - 蓝白主色调 */
+
+// 主色调
+$primary-color: #2196F3;
+$primary-light: #64B5F6;
+$primary-dark: #1976D2;
+
+// 辅助色
+$secondary-color: #607D8B;
+$success-color: #4CAF50;
+$warning-color: #FF9800;
+$error-color: #F44336;
+
+// 背景色
+$bg-color: #F5F5F5;
+$bg-light: #FFFFFF;
+$bg-gray: #E0E0E0;
+
+// 文字颜色
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-hint: #999999;
+
+// 边框颜色
+$border-color: #E0E0E0;
+
+// 卡片渐变
+$card-gradient-start: #E3F2FD;
+$card-gradient-end: #BBDEFB;
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 圆角
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+
+// 字体大小
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-xxl: 24px;
